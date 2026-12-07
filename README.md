@@ -1,10 +1,6 @@
 # Budgeting API - Controle Financeiro por Voz
 
-> **Trilha Spring Boot & Spring AI - DIO**
-> 
-> **Desenvolvido por: Leonardo Ziliotto**
-
----
+> **DIO - Spring Boot & Spring AI**
 
  **Sobre o projeto**  
 Budgeting API é uma API que recebe áudios com descrição de gastos, transcreve a fala, interpreta o caso do usuário, salva no banco de dados o local do gasto, valor e a categoria e gera uma resposta via áudio para a anotação. Pode também fazer consultas por categoria e data.
@@ -26,9 +22,6 @@ Budgeting API é uma API que recebe áudios com descrição de gastos, transcrev
 ## Aprendizados com o desafio
 **Com esse desafio aprendi conceitos de Domain-Driven Design (DDD), aprendi a usar o Spring Boot e o Spring AI, conheci o Spring Boot Docker Compose Support, que facilitou muito rodar a aplicação com MySQL sem precisar instalar nada manualmente. Também aprendi a usar tags como os Getters e Setters do Lombok e algumas configurações do Gradle.**
 
-
----
-
 ### Como executar a aplicação e testar o fluxo principal
 
 #### 1. Pré-requisitos
@@ -41,7 +34,7 @@ Budgeting API é uma API que recebe áudios com descrição de gastos, transcrev
 #### 2. Passo a Passo
 ```bash
 # Clone este repositório
-git clone https://github.com/LeonardoZi/DIO-Budgeting
+git clone https://github.com/CleitonPinto/Budgeting_Voice
 
 # Entre na pasta do projeto
 cd DIO-Budgeting
